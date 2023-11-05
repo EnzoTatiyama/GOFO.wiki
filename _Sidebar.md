@@ -13,7 +13,9 @@
 
 2. ⚙️ Protótipos
 
-> 2.1 [🖍️ Adicionar parque](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Classes-Principal)
+> 2.1 [🖍️ Adicionar parque](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Adicionar-parque)
+
+> 2.2 [🖍️ Reservar](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Adicionar-parque)
 
 3. ⚙️ Projeto Orientado a Objetos
 
