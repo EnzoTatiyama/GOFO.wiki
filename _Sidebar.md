@@ -19,6 +19,10 @@
 
 > 2.3 [🖍️ Cancelar reservar](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Cancelar-reserva)
 
+> 2.4 [🖍️ Caixa de E‐mail](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Caixa-de-E%E2%80%90mail)
+
+> 2.5 [🖍️ Login & Signup](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Login-&-Signup)
+
 3. ⚙️ Projeto Orientado a Objetos
 
 > 3.1 ⚙️ Diagramas de Classes
