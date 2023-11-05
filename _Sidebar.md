@@ -11,16 +11,18 @@
 
 >> 1.3.1 [📄 CSU01 – Adicionar parque](https://github.com/EnzoTatiyama/GOFO/wiki/CSU01-%E2%80%93-Adicionar-parque)
 
-> 1.4 [🖍️ Protótipos]()
+2. ⚙️ Protótipos
 
-2. ⚙️ Projeto Orientado a Objetos
+> 2.1 [🖍️ Adicionar parque](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Classes-Principal)
 
-> 2.1 ⚙️ Diagramas de Classes
+3. ⚙️ Projeto Orientado a Objetos
 
->> 2.1.1 [📑 Principal](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Classes-Principal)
+> 3.1 ⚙️ Diagramas de Classes
 
-> 2.2 ⚙️ Diagramas de Seqüência
+>> 3.1.1 [📑 Principal](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Classes-Principal)
 
->> 2.2.1 [📑 Adicionar parque](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Adicionar-parque)
+> 3.2 ⚙️ Diagramas de Seqüência
 
->> 2.2.2 [📑 Reservar](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Reservar)
+>> 3.2.1 [📑 Adicionar parque](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Adicionar-parque)
+
+>> 3.2.2 [📑 Reservar](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Reservar)
