@@ -1,0 +1,1 @@
+Sistema de reserva para campos de futebol. Ele atende aos jogadores e aos proprietários dos campos de futebol. Um administrador supervisiona as operações gerais do sistema e garante que não haja fraudes. Qualquer pessoa pode se registrar no sistema e criar um perfil. Ele pode ver os campos de futebol próximos a ele ou em uma área específica, ou todos eles.
