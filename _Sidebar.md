@@ -7,7 +7,7 @@
 
 > 1.2 [👥 Catálogo dos Atores](https://github.com/EnzoTatiyama/GOFO/wiki/Cat%C3%A1logo-dos-Atores)
 
-> 1.3 [📑 Diagrama dos Casos de Uso]()
+> 1.3 [📑 Diagrama dos Casos de Uso](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-dos-Casos-de-Uso)
 
 >> 1.3.1 [📄 CSU01 – Adicionar parque](https://github.com/EnzoTatiyama/GOFO/wiki/CSU01-%E2%80%93-Adicionar-parque)
 
