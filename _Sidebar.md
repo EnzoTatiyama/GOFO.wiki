@@ -14,3 +14,5 @@
 > 1.4 [🖍️ Protótipos]()
 
 2. ⚙️ Projeto Orientado a Objetos
+
+> 2.1 [📑 Diagrama de Classes Principal]()
