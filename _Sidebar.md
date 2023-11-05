@@ -17,6 +17,8 @@
 
 > 2.2 [🖍️ Reservar](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Reservar)
 
+> 2.3 [🖍️ Cancelar reservar](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Cancelar-reserva)
+
 3. ⚙️ Projeto Orientado a Objetos
 
 > 3.1 ⚙️ Diagramas de Classes
