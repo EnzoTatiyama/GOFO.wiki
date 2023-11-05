@@ -23,6 +23,10 @@
 
 > 2.5 [🖍️ Login & Signup](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Login-&-Signup)
 
+> 2.6 [🖍️ Perfil](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Perfil)
+
+> 2.7 [🖍️ Pesquisar parque](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Pesquisar-parque)
+
 3. ⚙️ Projeto Orientado a Objetos
 
 > 3.1 ⚙️ Diagramas de Classes
