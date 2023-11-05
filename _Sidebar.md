@@ -5,7 +5,7 @@
 
 > 1.1 [📝 Requisitos](https://github.com/EnzoTatiyama/GOFO/wiki/Requisitos)
 
-> 1.2 [👥 Catálogo dos Atores]()
+> 1.2 [👥 Catálogo dos Atores](https://github.com/EnzoTatiyama/GOFO/wiki/Cat%C3%A1logo-dos-Atores)
 
 > 1.3 [📑 Diagrama dos Casos de Uso]()
 
