@@ -18,3 +18,5 @@
 > 2.1 ⚙️ Diagramas de Classes
 
 >> 2.1.1 [📑 Diagrama de Classes Principal]()
+
+> 2.1 ⚙️ Diagramas de Seqüência
