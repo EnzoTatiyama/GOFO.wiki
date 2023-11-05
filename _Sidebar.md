@@ -23,3 +23,4 @@
 
 >> 2.2.1 [📑 Adicionar parque](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Adicionar-parque)
 
+>> 2.2.2 [📑 Reservar](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Adicionar-parque)
