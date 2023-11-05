@@ -1,3 +1,3 @@
 | Ator  | Descrição |
 | ------------- | ------------- |
-| Jogador  | Usuário do parque de futebol  |
+| Proprietário  | Proprietário do parque de futebol |
