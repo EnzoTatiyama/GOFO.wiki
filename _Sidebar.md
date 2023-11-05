@@ -3,7 +3,7 @@
 
 1. ⚙️ Engenharia de Requisitos
 
-> 1.1 [📝 Requisitos]()
+> 1.1 [📝 Requisitos](https://github.com/EnzoTatiyama/GOFO/wiki/Requisitos)
 
 > 1.2 [👥 Catálogo dos Atores]()
 
