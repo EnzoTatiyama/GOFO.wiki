@@ -9,6 +9,7 @@
 
 > 1.3 [📑 Diagrama dos Casos de Uso]()
 
+>> 1.3.1 [📄 CSU01 – Adicionar parque](https://github.com/EnzoTatiyama/GOFO/wiki/CSU01-%E2%80%93-Adicionar-parque)
 
 > 1.4 [🖍️ Protótipos]()
 
