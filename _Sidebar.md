@@ -11,27 +11,7 @@
 
 >> 1.3.1 [📄 CSU01 – Adicionar parque](https://github.com/EnzoTatiyama/GOFO/wiki/CSU01-%E2%80%93-Adicionar-parque)
 
-2. ⚙️ Protótipos
-
-> 2.1 [🖍️ Adicionar parque](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Adicionar-parque)
-
-> 2.2 [🖍️ Reservar](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Reservar)
-
-> 2.3 [🖍️ Cancelar reservar](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Cancelar-reserva)
-
-> 2.4 [🖍️ Caixa de E‐mail](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Caixa-de-E%E2%80%90mail)
-
-> 2.5 [🖍️ Login & Signup](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Login-&-Signup)
-
-> 2.6 [🖍️ Perfil](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Perfil)
-
-> 2.7 [🖍️ Pesquisar parque](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Pesquisar-parque)
-
-> 2.8 [🖍️ Detalhes do Parque](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Detalhes-do-Parque)
-
-> 2.9 [🖍️ eWallet](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-eWallet)
-
-> 2.10 [🖍️ Reportar parque](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipo-%E2%80%90-Reportar-parque)
+2. [🖍️ Protótipos](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipos)
 
 3. ⚙️ Projeto Orientado a Objetos
 
