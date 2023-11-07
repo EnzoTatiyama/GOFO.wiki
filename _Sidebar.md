@@ -27,4 +27,4 @@
 
 >> 3.2.3 [📑 Criar time](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Criar-time)
 
->> 3.2.4 [📑 Criar time](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Login-&-Signup)
+>> 3.2.4 [📑 Login & Signup](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Login-&-Signup)
