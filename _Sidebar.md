@@ -1,5 +1,5 @@
 
-# [⚽️ _GOFO_](https://github.com/Rafael-Sabugari/Source-Code-Inspection/wiki)
+# [⚽️ _GOFO_](https://github.com/EnzoTatiyama/GOFO/wiki)
 
 1. ⚙️ Engenharia de Requisitos
 
