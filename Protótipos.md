@@ -1,7 +1,7 @@
 |   | 
 | ------------- | 
 |[1. Adicionar parque](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipos#1-adicionar-parque)|
-|[2. Reservar](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipos#reservar)|
+|[2. Reservar](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipos#2-reservar)|
 |[3. Cancelar reserva](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipos#3-cancelar-reserva)|
 |[4. Caixa de E‐mail](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipos#4-caixa-de-email)|
 |[5. Login & Signup](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipos#5-login--signup)|
