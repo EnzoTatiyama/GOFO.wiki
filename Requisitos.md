@@ -8,7 +8,7 @@ Nosso sistema é um sistema de reserva para campos de futebol. Ele atende aos jo
 
 **Proprietário**. Esta é a pessoa que deseja registrar seu campo. Primeiro, ele se cadastra no sistema e cria um perfil como qualquer usuário, com seu nome, ID e senha, e-mail, telefone e localização padrão. Em seguida, ele solicita o registro de um campo e adiciona seu nome, sua localização, seu tamanho, as horas disponíveis, o preço por hora e o período de cancelamento. Um campo não está ativo até ser aprovado pelo administrador, que pode verificar se as informações fornecidas são verdadeiras.
 
-O **administrador** tem o direito de excluir um campo de jogo ou suspendê-lo. Isso geralmente ocorre se o proprietário realizar atividades fraudulentas, como reservas duplicadas, ou se o campo receber muitas reclamações dos jogadores. Em seguida, o administrador pode ativá-lo novamente ou excluí-lo completamente.
+O **Administrador** tem o direito de excluir um campo de jogo ou suspendê-lo. Isso geralmente ocorre se o proprietário realizar atividades fraudulentas, como reservas duplicadas, ou se o campo receber muitas reclamações dos jogadores. Em seguida, o administrador pode ativá-lo novamente ou excluí-lo completamente.
 
 O proprietário pode definir e alterar as horas disponíveis para reserva em seu campo. Ele pode visualizar suas reservas. E ele pode verificar o dinheiro em sua eWallet.
 
