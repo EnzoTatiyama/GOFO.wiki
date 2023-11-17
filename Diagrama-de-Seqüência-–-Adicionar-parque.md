@@ -5,13 +5,14 @@
 ## Classes usadas
 
 * SystemUI
-* UserAccount
+* PlaygroundOwner
+* Playground
+* Administrator
 
 ## Métodos usados
 
-* signUp()
-* checkUsername()
-* checkEmail()
-* checkStrongPassword()
-* User()
-* viewInfo()
+* addPlayground()
+* Playground()
+* addPlayground(playground)
+* playground()
+* notifyAdmin()
