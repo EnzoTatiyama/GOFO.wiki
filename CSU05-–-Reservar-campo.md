@@ -3,7 +3,7 @@
 |__Identificador__| CSU05 |
 | __Nome__ | Reservar|
 | __Atores__ | Jogador|
-| __Sumário__ | O jogador reserva um campo que está disponível pelo sistema|
+| __Sumário__ | O jogador reserva um campo que está disponível pelo sistema.|
 | __Complexidade__ |media  |
 | __Regras de Negócio__ | N/D |
 | __Pré-condição__ |O jogador estar registrado no sistema. |
