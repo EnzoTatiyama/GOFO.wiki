@@ -6,7 +6,7 @@
 | __Sumário__ |O jogador realiza o pagamento do campo reservado |
 | __Complexidade__ | Simples |
 | __Regras de Negócio__ | N/D |
-| __Pré-condição__ | O jogador está registrado no sistema, foi validado pelo administrador e possui saldo suficiente na eWallet para realizar o pagamento |
+| __Pré-condição__ | O jogador deve ter realizado a reserva|
 | __Pós-condição__ |O pagamento é realizado com sucesso  |
 | __Pontos de Inclusão__ | N/D |
 | __Pontos de Extensão__ | N/D |
