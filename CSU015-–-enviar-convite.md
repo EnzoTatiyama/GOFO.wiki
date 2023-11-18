@@ -14,7 +14,7 @@
 ### Fluxo Principal
 
 1-O jogador realiza o login no aplicativo.<br />
-2-O jogador acessa a interface da "equipe"<br />
+2-O jogador acessa a interface das "equipes"<br />
 3-O jogador seleciona o time que deseja enviar o convite.<br />
 4-O sistema exibe uma lista dos membros da equipe selecionada<br />
 5-O jogador confirma a seleção da equipe.<br />
