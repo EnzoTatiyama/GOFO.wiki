@@ -12,3 +12,7 @@
 | __Pontos de Extensão__ | N/D |
 
 ### Fluxo Principal
+
+1-O administrador é notificado sobre relatos de um campo especifico.<br />
+2-O sistema mostra as informações sobre o campo em questão.<br />
+3-O administrador, por precaução, suspende o campo em questão.<br />
