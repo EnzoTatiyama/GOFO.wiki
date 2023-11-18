@@ -12,7 +12,7 @@
 | __Pontos de Extensão__ | N/D |
 
 ### Fluxo Principal
-1-O jogador efetua o login em sua conta no sistema.
-2-O jogador seleciona a opção para visualizar suas reservas.
-3-Sistema realiza o calculo baseado nas informações da reserva.
-4-Sistema 
+1-O jogador efetua o login em sua conta no sistema.<br />
+2-O jogador seleciona a opção para visualizar suas reservas.<br />
+3-Sistema realiza o calculo baseado nas informações da reserva.<br />
+4-Sistema exibe o valor total da reserva.<br />
