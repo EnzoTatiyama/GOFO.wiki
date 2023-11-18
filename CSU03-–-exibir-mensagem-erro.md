@@ -1,6 +1,6 @@
 |   |   |
 |---|---|
-|__Identificador__| CSU02 |
+|__Identificador__| CSU03 |
 | __Nome__ |Exibir mensagem de erro |
 | __Atores__ | Jogador|
 | __Sumário__ |O jogador realiza o pagamento, no entanto, ocorre um erro no processo. |
