@@ -11,6 +11,7 @@
 
 >> 1.3.1 [📄 CSU01 – Adicionar parque](https://github.com/EnzoTatiyama/GOFO/wiki/CSU01-%E2%80%93-Adicionar-parque)
 >> 1.3.2 [📄 CSU02 – Fazer pagamento](https://github.com/EnzoTatiyama/GOFO/wiki/CSU01-%E2%80%93-fazer-pagamento)
+>> 1.3.3 [📄 CSU03 – Exibir mensagem de erro](https://github.com/EnzoTatiyama/GOFO/wiki/CSU01-%E2%80%93-exibir-mensagem-erro)
 
 2. [🖍️ Protótipos](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipos)
 
