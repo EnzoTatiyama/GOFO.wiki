@@ -15,7 +15,7 @@
 
 1-O jogador realiza o acesso ao aplicativo.<br />
 2-O jogador navega até a aba para criar o time.<br />
-3-O jogador coloca as informações dos integrantes do time.<br />
-4-O jogador confirmar as informações fornecidas<br />
+3-O jogador insere as informações dos integrantes do time.<br />
+4-O jogador confirma as informações fornecidas.<br />
 5-O sistema valida os dados e cria o time.<br />
-6-O sistema armazena as informações <br />
+6-O sistema armazena as informações.<br />
