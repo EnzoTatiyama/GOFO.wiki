@@ -1,7 +1,7 @@
 |   |   |
 |---|---|
 |__Identificador__| CSU02 |
-| __Nome__ | Fazer pagamento |
+| __Nome__ |Fazer pagamento |
 | __Atores__ | |
 | __Sumário__ | |
 | __Complexidade__ |  |
