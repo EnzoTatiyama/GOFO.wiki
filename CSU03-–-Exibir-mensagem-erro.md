@@ -12,3 +12,8 @@
 | __Pontos de Extensão__ | N/D |
 
 ### Fluxo Principal
+
+1-Jogador acessa a parte do pagamento. <br />
+2-O sistema verifica o saldo disponível do jogador. <br />
+3-Sistema identifica saldo insuficiente<br />
+4-Mensagem de erro retorna para o jogador.<br />
