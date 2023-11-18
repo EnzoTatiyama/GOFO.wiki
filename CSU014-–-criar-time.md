@@ -3,7 +3,7 @@
 |__Identificador__| CSU14 |
 | __Nome__ | Criar time.|
 | __Atores__ | Jogador|
-| __Sumário__ | O jogador acessa o aplicativo e cria o time, incluindo os e-mails dos membros da equipe . |
+| __Sumário__ | Realizar a criação do time, incluindo os e-mails dos membros da equipe . |
 | __Complexidade__ |Media |
 | __Regras de Negócio__ | N/D |
 | __Pré-condição__ |O jogador deve estar registrado no aplicativo e ser validado pelo administrador.|
