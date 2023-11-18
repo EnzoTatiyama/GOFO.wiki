@@ -13,7 +13,7 @@
 
 ### Fluxo Principal
 
-1-Após ter realizado a reserva do campo, o jogador avança para a etapa de pagamento.<br />
+1-O jogador avança para a etapa de pagamento.<br />
 2-O sistema verifica se o jogador tem saldo disponível<br />
-3-Sistema identifica saldo insuficiente<br />
-4-Mensagem de erro retorna para o jogador.<br />
+3-O sistema identifica saldo insuficiente<br />
+4-O jogador recebe a mensagem de erro.<br />
