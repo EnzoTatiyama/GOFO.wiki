@@ -11,6 +11,8 @@
 | __Pontos de Inclusão__ | N/D |
 | __Pontos de Extensão__ | N/D |
 
+### Fluxo Principal
+
 1-O jogador acessa o sistema.<br />
 2-O jogador acessa a seção de relatórios.<br />
 3-O sistema apresenta a interface do relatório.<br />
