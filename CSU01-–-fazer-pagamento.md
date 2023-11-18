@@ -2,7 +2,7 @@
 |---|---|
 |__Identificador__| CSU02 |
 | __Nome__ |Fazer pagamento |
-| __Atores__ | |
+| __Atores__ | Jogadores|
 | __Sumário__ | |
 | __Complexidade__ |  |
 | __Regras de Negócio__ | N/D |
