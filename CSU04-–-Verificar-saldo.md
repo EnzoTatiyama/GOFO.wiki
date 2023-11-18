@@ -16,4 +16,4 @@
 1-O jogador efetua o login em sua conta no sistema.<br />
 2-O sistema permite o acesso a parte do saldo do ewallet.<br />
 3-O jogador visualiza o seu saldo disponível.<br />
-4-Satisfeito com a confirmação do saldo, o jogador finaliza o processo de verificação.<br />
+4-O jogador conclui o processo de verificação.<br />
