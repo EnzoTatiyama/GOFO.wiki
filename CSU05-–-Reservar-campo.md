@@ -14,9 +14,9 @@
 ### Fluxo Principal
 
 1-O jogador acessa a parte de reservas do sistema.<br />
-2-O jogador escolhe as suas preferencias, como data, horário e localização.<br />
-3-Sistema verifica a disponibilidade baseado nas preferencias do jogador.<br />
-4-Jogador seleciona o campo baseado na disponibilidade informada pelo sistema.<br />
-5-Jogador confirma a reserva do campo.<br />
-6-Sistema atualiza os seus registros.<br />
-7-Sistema envia uma notificação de confirmação da reserva para o jogador.<br />
+2-O jogador escolhe suas preferências, como data, horário e localização.<br />
+3-O sistema verifica a disponibilidade com base nas preferências do jogador.<br />
+4-O jogador seleciona o campo com base na disponibilidade informada pelo sistema.<br />
+5-O jogador confirma a reserva do campo.<br />
+6-O sistema atualiza seus registros.<br />
+7-O sistema envia uma notificação de confirmação da reserva para o jogador.<br />
