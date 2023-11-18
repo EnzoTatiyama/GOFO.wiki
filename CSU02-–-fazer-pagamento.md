@@ -13,3 +13,9 @@
 
 ### Fluxo Principal
 
+1-Após ter realizado a reserva do campo, o jogador dá continuidade para a parte do pagamento.
+2-O sistema verifica se o jogador tem saldo disponível
+3-O sistema processa o pagamento, transferindo o valor da eWallet do jogador para a eWallet do proprietário do campo.
+4-Após o pagamento ter sido realizado com sucesso, o sistema atualiza o status da reserva.
+5-O sistema envia a confirmação de pagamento para o jogador.
+
