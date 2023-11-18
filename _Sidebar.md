@@ -16,6 +16,16 @@
 >> 1.3.5 [📄 CSU05 – Reservar campo](https://github.com/EnzoTatiyama/GOFO/wiki/CSU05-%E2%80%93-Reservar-campo)<br />
 >> 1.3.6 [📄 CSU06 – Verificando campos disponiveis](https://github.com/EnzoTatiyama/GOFO/wiki/CSU06-%E2%80%93-Verificando-campos)<br />
 >> 1.3.7 [📄 CSU07 – Verificando horários disponiveis](https://github.com/EnzoTatiyama/GOFO/wiki/CSU07-%E2%80%93-Verificando-horarios)<br />
+>> 1.3.8 [📄 CSU08 – Pagando o valor](https://github.com/EnzoTatiyama/GOFO/wiki/CSU08-%E2%80%93-pagando-valor)<br />
+>> 1.3.9 [📄 CSU09 – Aprovar dados](https://github.com/EnzoTatiyama/GOFO/wiki/CSU09-%E2%80%93-aprovar-dados)<br />
+>> 1.4.0 [📄 CSU10 – Comunicar](https://github.com/EnzoTatiyama/GOFO/wiki/CSU010-%E2%80%93-comunicar)<br />
+>> 1.4.1 [📄 CSU11 – Suspender campo](https://github.com/EnzoTatiyama/GOFO/wiki/CSU011-%E2%80%93-suspender)<br />
+>> 1.4.2 [📄 CSU12 – Apagar campo](https://github.com/EnzoTatiyama/GOFO/wiki/CSU012-%E2%80%93-apagar)<br />
+>> 1.4.3 [📄 CSU13 – reativar campo](https://github.com/EnzoTatiyama/GOFO/wiki/CSU013-%E2%80%93-reativar)<br />
+>> 1.4.3 [📄 CSU14 – Criar time](https://github.com/EnzoTatiyama/GOFO/wiki/CSU014-%E2%80%93-criar-time)<br />
+
+
+
 
 
 
