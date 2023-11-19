@@ -1,12 +1,12 @@
 |   |   |
 |---|---|
 |__Identificador__| CSU01 |
-| __Nome__ | Adicionar parque |
+| __Nome__ | Definir horários disponíveis |
 | __Atores__ | Proprietário |
 | __Sumário__ | O proprietário do campo definir os horários disponíveis para a reserva.|
 | __Complexidade__ | Médio |
 | __Regras de Negócio__ | N/D |
-| __Pré-condição__ | O campo estar registrado no aplicativo |
+| __Pré-condição__ | O campo estar registrado no aplicativo. |
 | __Pós-condição__ | O sistema registrar os horários disponíveis definido pelo proprietário.|
 | __Pontos de Inclusão__ | N/D |
 | __Pontos de Extensão__ | N/D |
