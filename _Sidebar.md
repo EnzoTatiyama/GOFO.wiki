@@ -25,6 +25,7 @@
 >> 1.4.4 [📄 CSU14 – Criar time](https://github.com/EnzoTatiyama/GOFO/wiki/CSU014-%E2%80%93-criar-time)<br />
 >> 1.4.5 [📄 CSU15 – Enviar convite](https://github.com/EnzoTatiyama/GOFO/wiki/CSU015-%E2%80%93-enviar-convite)<br />
 >> 1.4.6 [📄 CSU16 – Cancelar reserva](https://github.com/EnzoTatiyama/GOFO/wiki/CSU016-%E2%80%93-cancelar-reserva)<br />
+>> 1.4.7 [📄 CSU17 – Definir horários disponiveis](https://github.com/EnzoTatiyama/GOFO/wiki/CSU017-%E2%80%93-definir-horarios)<br />
 
 
 
