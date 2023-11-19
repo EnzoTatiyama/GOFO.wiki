@@ -1,6 +1,6 @@
 |   |   |
 |---|---|
-|__Identificador__| CSU01 |
+|__Identificador__| CSU017 |
 | __Nome__ | Definir horários disponíveis |
 | __Atores__ | Proprietário |
 | __Sumário__ | O proprietário do campo definir os horários disponíveis para a reserva.|
