@@ -1,6 +1,6 @@
 |   |   |
 |---|---|
-|__Identificador__| CSU015 |
+|__Identificador__| CSU010 |
 | __Nome__ | Reportar|
 | __Atores__ | Jogador|
 | __Sumário__ | O jogador reporta qualquer tipo de problema enfrentado pela aplicação.|
