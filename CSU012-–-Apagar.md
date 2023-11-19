@@ -1,6 +1,6 @@
 |   |   |
 |---|---|
-|__Identificador__| CSU015 |
+|__Identificador__| CSU012 |
 | __Nome__ | Apagar|
 | __Atores__ | Administrador|
 | __Sumário__ | O administrador é informado sobre relatos associados a um determinado campo, e com base nessas informações, ele toma a decisão de exclui-lo definitivamente|
