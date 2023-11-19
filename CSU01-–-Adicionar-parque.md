@@ -17,6 +17,7 @@
 2-O proprietário solicita o registro do campo, fornecendo informações crucias, tais como o nome do campo, sua localização, datas de disponibilidade, entre outras informações.<br />
 3-O administrador do sistema analisa todas as informações do campo.<br />
 4-O administrador do sistema aprova o registro do campo <br />
+5-O administrador do sistema registra o campo.
 
 
 
