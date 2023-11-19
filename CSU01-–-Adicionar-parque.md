@@ -13,5 +13,11 @@
 
 ### Fluxo Principal
 
+1-Proprietario cria um perfil no aplicativo.
+2-O proprietário solicita o registro do campo, fornecendo informações crucias, tais como o nome do campo, sua localização, datas de disponibilidade, entre outras informações.
+3-O administrador do sistema analisa todas as informações do campo.
+4-O administrador do sistema aprova o registro do campo 
+
+
 
 
