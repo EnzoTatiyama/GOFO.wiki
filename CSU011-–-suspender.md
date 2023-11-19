@@ -1,6 +1,6 @@
 |   |   |
 |---|---|
-|__Identificador__| CSU015 |
+|__Identificador__| CSU011 |
 | __Nome__ | Suspender|
 | __Atores__ | Administrador|
 | __Sumário__ | O administrador é informado sobre relatos associados a um determinado campo, e com base nessas informações, ele toma a decisão de suspende-lo|
