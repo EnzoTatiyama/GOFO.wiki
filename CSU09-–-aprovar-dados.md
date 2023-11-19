@@ -4,7 +4,7 @@
 | __Nome__ | Aprovar dados |
 | __Atores__ | Administrador|
 | __Sumário__ | O administrador analisa as informações do jogador para confirmar a reserva.  |
-| __Complexidade__ |baixa |
+| __Complexidade__ |Media |
 | __Regras de Negócio__ | N/D |
 | __Pré-condição__ |O jogador estar cadastrado no aplicativo. |
 | __Pós-condição__ |O administrador aprovar os dados do jogador e consequentemente a reserva.|
