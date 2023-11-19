@@ -14,5 +14,5 @@
 1-O jogador acessa o aplicativo.<br />
 2-O jogador acessa a opção "verificar campos disponíveis"<br />
 3-O sistema solicita uma localização.<br />
-4-O jogador informa a localização<br />
+4-O jogador informa a localização.<br />
 5-O sistema exibe os campos disponíveis.<br />
