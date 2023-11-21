@@ -30,6 +30,8 @@
 
 2. ⚙️ Casos de teste
 
+  >> 2.1 [📄 CT01 – Adicionar parque](https://github.com/EnzoTatiyama/GOFO/wiki/CT01-Adicionar-parque)
+
 3. [🖍️ Protótipos](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipos)
 
 4. ⚙️ Projeto Orientado a Objetos
