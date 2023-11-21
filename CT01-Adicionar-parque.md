@@ -4,6 +4,7 @@
 |__Cenário 2__|__Fluxo Principal__|__Fluxo de Exceção__|
 
 |   |   |
+|---|---|
 |__Decisão__|__Cenário 1__|__Cenário 2__|
 |__Input errado__|__N__|__S__|
 
