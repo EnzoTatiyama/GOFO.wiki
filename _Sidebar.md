@@ -28,7 +28,7 @@
 >> 1.4.7 [📄 CSU17 – Definir horários disponiveis](https://github.com/EnzoTatiyama/GOFO/wiki/CSU017-%E2%80%93-definir-horarios)<br />
 >> 1.4.8 [📄 CSU18 – Ewallet](https://github.com/EnzoTatiyama/GOFO/wiki/CSU018-%E2%80%93-Ewallet)<br />
 
-2. ⚙️ [📑 Casos de teste](https://github.com/EnzoTatiyama/GOFO/wiki/Casas-de-Teste)
+2.[⚙️ Casos de teste]()
 
 3. [🖍️ Protótipos](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipos)
 
