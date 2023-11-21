@@ -30,7 +30,25 @@
 
 2. ⚙️ Casos de teste
 
-  >> 2.1 [📄 CT01 – Adicionar parque](https://github.com/EnzoTatiyama/GOFO/wiki/CT01-Adicionar-parque)
+  >> 2.1 [📄 CT01 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT01)
+  >> 2.2 [📄 CT02 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT02)
+  >> 2.3 [📄 CT03 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT03)
+  >> 2.4 [📄 CT04 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT04)
+  >> 2.5 [📄 CT05 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT05)
+  >> 2.6 [📄 CT06 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT06)
+  >> 2.7 [📄 CT07 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT07)
+  >> 2.8 [📄 CT08 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT08)
+  >> 2.9 [📄 CT09 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT09)
+  >> 2.10 [📄 CT10 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT10)
+  >> 2.11 [📄 CT11 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT11)
+  >> 2.12 [📄 CT12 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT12)
+  >> 2.13 [📄 CT13 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT13)
+  >> 2.14 [📄 CT14 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT14)
+  >> 2.15 [📄 CT15 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT15)
+  >> 2.16 [📄 CT16 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT16)
+  >> 2.17 [📄 CT17 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT17)
+  >> 2.18 [📄 CT18 ](https://github.com/EnzoTatiyama/GOFO/wiki/CT18)
+
 
 3. [🖍️ Protótipos](https://github.com/EnzoTatiyama/GOFO/wiki/Prot%C3%B3tipos)
 
