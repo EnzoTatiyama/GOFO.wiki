@@ -1,12 +1,12 @@
 |   |   |
 |---|---|
-|__Cenário 1__|__Fluxo Principal__|  |
-|__Cenário 2__|__Fluxo Principal__|__Fluxo de Exceção__| |
+|__Cenário 1__| Fluxo Principal |  |
+|__Cenário 2__| Fluxo Principal | Fluxo de Exceção | |
 
 |   |   |
 |---|---|
-|__Decisão__|__Cenário 1__|__Cenário 2__|
-|__Input errado__|__N__|__S__|
+|__Decisão__| Cenário 1 | Cenário 2 |
+|__Input errado__| N | S |
 
 |   |   |
 |---|---|
