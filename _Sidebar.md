@@ -48,7 +48,7 @@
 
 >> 3.2.4 [📑 Login & Signup](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Login-&-Signup)
 
-> 3.3 ⚙️ Diagramas de Seqüência
+> 3.3 ⚙️ Diagramas de Estado
 
 >> 3.1.1 [📑 Principal](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Estado)
 
