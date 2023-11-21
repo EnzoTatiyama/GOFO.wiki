@@ -1,7 +1,7 @@
 |   |   |
 |---|---|
 |__Cenário 1__|__Fluxo Principal__|  |
-|__Cenário 2__|__Fluxo Principal__|__Fluxo de Exceção__|
+|__Cenário 2__|__Fluxo Principal__|__Fluxo de Exceção__| |
 
 |   |   |
 |---|---|
