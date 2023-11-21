@@ -50,6 +50,6 @@
 
  > 4.3 ⚙️ Diagramas de Estado
 
->> 4.1.1 [📑 Principal](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Estado)
+>> 4.3.1 [📑 Principal](https://github.com/EnzoTatiyama/GOFO/wiki/Diagrama-de-Estado)
 
 
